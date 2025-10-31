@@ -1,0 +1,13 @@
+## .gitignore for C# .NET Project
+
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+packages/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+Thumbs.db
+.DS_Store
